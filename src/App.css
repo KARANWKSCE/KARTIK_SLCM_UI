@@ -1,0 +1,842 @@
+.top100per {
+	padding: 0px;
+	width: 100%;
+    height: 21px;
+}
+.topLOGO {
+	height: 57px;
+	width: 186px;
+	vertical-align:top;
+	padding: 0px;
+}
+.topBASE {
+	vertical-align: top;
+	padding: 0px;
+}
+.topRIGHT {
+	padding: 0px;
+	height: 21px;
+	width: 37px;
+}
+.topUSER {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #696969;
+	background-repeat: no-repeat;
+	height: 34px;
+	width: 325px;
+	padding-left: 7px;
+	font-size: 11px;
+	padding-top: 1px;
+}
+.topDATE {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #696969;
+	background-repeat: no-repeat;
+	width:1000px;
+	height: 35px;
+	padding-right: 7px;
+	font-size: 11px;
+	text-align:right;
+	vertical-align: top;
+	padding-top: 3px;
+}
+.topTHIN {
+	padding: 0px;
+	height: 1px;
+	width: 324px;
+}
+
+.tabOFF {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	color:#000000;
+	background-color: #D8D8E0;
+	padding: 2px 0px 0px;
+	height: 22px;
+	text-align: center;
+	vertical-align: middle;
+}
+.ButtonOFF {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	color:#000000;
+	background-color: #D8D8E0;
+	padding: 2px 0px 0px;
+	
+	text-align: center;
+	vertical-align: middle;
+	}
+.ButtonON {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #ffffff;
+	background-color: #99CC99;
+	padding: 2px 0px 0px;	
+	text-align: center;
+	vertical-align: middle;
+	}
+.ButtonONAlignLeft {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #ffffff;
+	background-color: #99CC99;	
+	padding: 2px 0px 0px;
+	text-align: left;
+	vertical-align: middle;
+	}
+.tabOFFlink {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	color:#59595C;
+	text-decoration: none;
+	padding: 0px;
+}
+
+.tabON {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	background-color: #005242;
+	color:#FFFFFF;
+	padding: 2px 0px 0px;
+	height: 22px;
+	text-align: center;
+	vertical-align: middle;
+}
+.tabONlink {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color:#FFFFFF;
+	background-color: #005242;
+	font-weight:bold;
+	text-decoration: none;
+	padding: 0px;
+}
+
+.tabHORZONTAL {
+	width: 100%;
+	background:#58A060;
+	font-size: 0px;
+	padding: 0px;
+	height: 1px;
+}
+.tabSUBTAB {
+	color:#455235;
+	width: 100%;
+	background:#58A060;
+	font-size: 11px;
+	padding: 0px 0px 0px 8px;
+	height: 18px;
+}
+.tabSUBTABoff {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color:#ffffff;
+	text-decoration:none;
+	padding: 0px;
+	height: 18px;
+}
+
+.tabSUBTABgap {
+	font-size: 15px;
+	width: 15px;
+	text-align: center;
+}
+.breadcrumb {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color:#696969;
+	padding-left: 6px;
+}
+.breadcrumbLINK {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color:gray;
+	text-decoration: underline;
+}
+a.breadcrumbLINK:hover {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color:gray;
+	text-decoration: underline;
+}
+.helpTEXT {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	text-align: right;
+	padding-right: 7px;
+}
+.helpLINK {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-decoration: underline;
+	color: blue;
+	cursor: pointer;
+}
+a.helpLINK:hover {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-decoration: underline;
+}
+.banHeader		
+{
+	color: #FFFFFF; 
+    font: bold 15px arial,helvetica,sans-serif,verdana;
+}
+.dataGrid {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	background-color: #FFFFE0;
+	padding: 2px 0px 0px;	
+	vertical-align: middle ;	
+	font-size: 12px;
+	color:#696969;
+	border-style:inset;
+	border-color:green;
+	border-width:3.33px;
+	}
+.headline {
+        background-repeat: repeat-x;
+        width: 5000px;
+        color: #FFFFFF;
+        font: bold 16px arial,helvetica,sans-serif,verdana;
+        height: 23px;
+        }
+
+.formHeader {
+	font-family: Arial, sans-serif;
+	font-weight: bold;
+	font-size: 16px;
+	padding-left: 6px;
+	height:20px;
+	border-left: 1px solid #0b0b0b;
+	border-bottom: 1px solid #0b0b0b;
+	border-right: 1px solid #0b0b0b;
+	border-top: 1px solid #0b0b0b;
+}
+
+.TableHeader {
+	font-family:bold 16px arial,helvetica,sans-serif,verdana;
+	font-weight: bolder;
+	background-color: #FFFFE0;
+	padding-left: 20px;
+	height:20px;
+	border-width: thin;
+	border-style: solid;
+}
+.trstyle {	
+	background-color: white;	
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    width: 115px;
+    padding: 1px 5px;  
+  	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 
+	
+}
+
+.TableTAB {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color:#696969;
+	padding-left: 8px;
+	background-color: white;
+	height:35px;
+	border-style:inset;
+	border-color:green;
+	border-width:thin;
+}
+.tdPINK612
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	color: #000000;
+	text-align :left; 
+
+}
+.noteTEXT {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color:#696969;
+	padding-left: 6px;
+}
+.WebLabel {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: Black;
+	margin-bottom: 0px;
+}
+.WebUsrLabel {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #660033;
+}
+.footer{
+  	font-family: Arial, Helvetica, sans-serif;	
+	font-size: 10px;
+	color: Black;	
+	font-weight:lighter;
+	width:100%;
+	height:90px;  
+	position:fixed;
+}
+
+
+.WebTextBox {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+.rdblist 
+{
+    font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+    margin-left: 1px;
+}
+
+.stabBG {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #455235;
+	background-color: #A8C880;
+	padding: 0px 5px;
+	height: 25px;
+	vertical-align: middle;
+}
+.stabLINKoff {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-decoration:none;
+	color: #333333;
+	padding-right: 6px;
+	padding-left: 6px;
+}
+.stabLINKon {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	text-decoration:none;
+	color: #333333;
+	padding-right: 6px;
+	padding-left: 6px;
+}
+.dataHEADER {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	color: #333333;
+	background-color: #BFD7A2;
+	text-align: center;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+}
+.dataSTRIPWHITE {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color:  white;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	border-left: 1px solid #0b0b0b;
+	border-bottom: 1px solid #0b0b0b;
+	border-right: 1px solid #0b0b0b;
+	border-top: 1px solid #0b0b0b;
+}
+.dataSTRIPWHITEGreen {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color:  white;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	border-left: 1px solid #0b0b0b;
+	border-bottom: 1px solid #0b0b0b;
+	border-right: 1px solid #0b0b0b;
+	border-top: 1px solid #0b0b0b;
+	color:Green;
+}
+.dataSTRIPGRAY {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color: #f1f1f1;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	border-left: 1px solid #0b0b0b;
+	border-bottom: 1px solid #0b0b0b;
+	border-right: 1px solid #0b0b0b;
+	border-top: 1px solid #0b0b0b;
+}
+
+.dataSTRIPRed {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	border: 1px solid #e1e1e1;
+	color:Red;
+}
+.dataSTRIPGREEN {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #333333;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	background-color: #E1ECD5;
+}
+.dataFIELDNUMBER {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	height: 20px;
+	padding-right: 5px;
+	padding-left: 5px;
+	text-align:right;
+}
+.td1
+{
+   vertical-align:middle;
+   padding-bottom:10px;
+   padding-top:20px;
+   text-align:center;
+}
+.lblRight {    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    color:#696969; 	
+	text-align:right; 
+}
+.linkCenter {    
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color:gray;
+	text-decoration: underline;
+	text-align:center; 
+}
+.tr1
+{
+   vertical-align:middle;
+   padding-top:10px;
+   text-align:center;
+}
+.dataTABLE 
+{
+	border: 1px solid #212121;
+	border: 1px solid #BFD7A2;
+	border: 1px solid #c0c0c0;
+    padding: 5px;
+	width: 100%;
+}
+.formSIDETEXT
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	text-align: left;
+	color: #000000;
+}
+.formRIGHTTEXT
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	text-align: right;
+	color: #000000;
+}
+.formCENTRETEXT
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight:bold;
+	text-align:center  ;
+	color: #000000;
+}
+
+.formVALUETEXT
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-align: left ;
+	color: #000000;
+}
+.formLISTBOX {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+.nestedGAP {
+	font-size: 1px;
+	width: 5px;
+}
+.nestedMIDDLE {
+	padding: 5px;
+	border: 1px solid #cccccc;
+	height: 100%;
+	vertical-align:top;
+}
+.nestedTABLE {
+	padding: 0px;
+	width: 100%;
+	vertical-align:top;
+}
+
+.button {
+	padding: 1px 5px;
+    font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;	    
+    height: 22px;
+}
+
+.dataGridStyle
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background-color: #f1f1f1;
+	height: 24px;
+	padding-right: 5px;
+	padding-left: 5px;
+	border-left: 1px solid #0b0b0b;
+	border-bottom: 1px solid #0b0b0b;
+	border-right: 1px solid #0b0b0b;
+	border-top: 1px solid #0b0b0b;
+}
+.lblFooter {
+	font-family: Arial, Helvetica, sans-serif;	
+	font-size: 10px;
+	color: Black;	
+	font-weight:lighter;
+	width:100%;
+	height:90px;
+	}
+.linkReport
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size :12px;	
+	padding-left:0px;
+	padding-right:0px;
+}
+.lblUserMessage
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size :13px;  
+	color:Red;
+	padding-left:5px;
+	padding-right:0px;
+}
+.tdstyle1
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    width:130px;
+    padding: 1px 5px;  
+  	border-left: 1px inset #e1e1e1;
+	border-bottom: 1px inset #e1e1e1;
+	border-right: 1px inset #e1e1e1;
+	border-top: 1px inset #e1e1e1; 
+	text-align:center;
+    border-width:3.8px;
+}
+.tdstyle2 
+{ 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 12px; 
+    cursor: hand; 
+    width: 130px; 
+    padding: 1px 5px; 
+    height: 18px; 
+} 
+.tdstyle2colspan
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    padding: 1px 5px;  
+ }
+.tdstyle3
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    width:130px;
+    padding: 1px 5px;  
+  	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 	
+}
+ 
+.tdleft
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    cursor: hand;
+    width: 97px;
+    padding: 1px 5px;  
+  	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 
+	text-align:left;
+}
+.thstyle
+{
+	width:180px;
+	font-size: 16px;
+	color: #0000CD; 
+	background-color: #FFFFE0;
+}
+.thstyle2
+{
+	font-size: 14px;
+	width:180px;
+    font-weight:bolder;
+	background-color: #FFFFE0;
+	height: 16px;
+}
+.thstylePopup
+{
+	font-size: 14px;
+	width:180px;
+    font-weight:bolder;
+	
+	height: 16px;
+}
+.body
+{
+	margin-bottom:5px;
+	width: 100%;
+	background-color: #FDEFBF; 
+	height: 100%;
+}
+.div
+{
+	font-family :16px arial,helvetica,sans-serif,verdana;
+	border-width: thin;
+	border-style: solid;	
+}
+
+.mGrid {  
+	font-weight: bold;
+	background-color: #FFFFE0;
+	padding: 2px 0px 0px;		
+	font-size: 12px;
+	color:#696969;
+	border-style:inset;
+	border-color:green;
+	width:100%;
+	border-width: 1.8px;
+}   
+.mGrid td {    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color:#696969;
+    padding: 1px 5px;  
+    background-color: White;
+  	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 	
+	text-align:left; 
+	overflow: hidden;
+	text-overflow: ellipsis;
+	word-break: break-word;
+	border-width: 1.5px;
+}   
+.mGrid th {    
+	width:130px;
+	font-size: 12px;
+	color:#696969;
+	background-color:#FFFFE0;     
+}
+.GridItemStyle
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 3px;
+	width :7%;
+	text-align:center;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 		
+}
+.GridItemStyle2
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 6px;
+	width :20%;
+	text-align:left;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 			
+}
+.GridItemStyle10
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 6px;
+	width :15%;
+	text-align:left;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 			
+}
+.GridItemStyle5
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 6px;
+	width :12%;
+	text-align:left;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 			
+}
+.GridItemStyle3
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 2px;
+	width :17%;
+	text-align:left;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 			
+}
+.GridItemStyle4
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left:1px;
+	width :5%;
+	text-align:center;	
+}   
+.hidecol
+{
+    display:none;
+}
+.viscol
+{
+    display:block;
+}
+.mGrid .pgr a { color: #666; text-decoration: none; }   
+.mGrid .pgr a:hover { color: #000; text-decoration: none; }  
+
+.panelStyle
+{
+ text-align :left ;
+ Height:400px;
+ padding-left : 10px;
+}
+
+
+div.MaskedDiv
+{
+	visibility: hidden;
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	height:1024px;
+	font-family: verdana, Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	padding: 40px;
+	background-color: gray;
+    zoom: 1;
+    filter: alpha(opacity=50);
+    z-index: 100;
+    opacity: 0.7; 
+
+} 
+div.ModalPopup
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	background-color: #CCCCCC !important;
+	position: absolute; 
+	z-index: 10000;
+	visibility: hidden;
+	color: Black;
+	border-style: solid;
+	border-color: #999999;
+	border-width: 1px;
+	width: 100px;
+	height: auto;
+} 
+.SwBorderStyle
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left:1px;
+	width :5%;
+	text-align:center;
+	border-color: #FDEFBF;
+	border-style:none;	
+}  
+.GridStyle
+{
+    max-height:200px;
+    text-align: left;
+    overflow: auto;
+}
+div.scrollableNew {
+    max-height:200px;
+  
+    overflow: auto;
+}
+.GridItemStyle6
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color:#696969;
+	padding-left: 3px;
+	width :5%;
+	text-align:center;
+	border-left: 1px inset #0b0b0b;
+	border-bottom: 1px inset #0b0b0b;
+	border-right: 1px inset #0b0b0b;
+	border-top: 1px inset #0b0b0b; 
+	border-color: Black;		
+}
+button.link {
+	background: none!important;
+	border: none;
+	padding: 0!important;
+	font-family: arial, sans-serif;
+	color: #069;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.col {
+	border-style: solid;
+	border-color: green;
+	border-width: thin;
+}

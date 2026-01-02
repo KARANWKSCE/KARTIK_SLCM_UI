@@ -1,0 +1,112 @@
+import React from "react";
+import { render, screen, fireEvent, waitFor } from "@testing-library/react";
+import "@testing-library/jest-dom";
+import DetailCircuitMap from "./DetailCircuitMap";
+import { MemoryRouter } from "react-router";
+import { WidthContext } from "../../utils/WidthContext";
+import { useSearchParams } from "react-router";
+
+// Mock the image import
+jest.mock("../../images/n5.gif", () => "mocked-file-logo");
+
+// Mock useSearchParams
+jest.mock("react-router", () => ({
+  ...jest.requireActual("react-router"),
+  useSearchParams: jest.fn(),
+}));
+
+jest.mock("../../Auth/groupAuth", () => ({
+  isAdmin: jest.fn(() => true),
+  isUser: jest.fn(() => true),
+}));
+
+const mockSetActiveWidth = jest.fn();
+const mockSetSearchParams = jest.fn();
+
+const renderWithRouterAndContext = (ui, { route = "/" } = {}) => {
+  return render(
+    <MemoryRouter initialEntries={[route]}>
+      <WidthContext.Provider value={{ setActiveWidth: mockSetActiveWidth }}>
+        {ui}
+      </WidthContext.Provider>
+    </MemoryRouter>
+  );
+};
+
+describe("DetailCircuitMap", () => {
+  beforeEach(() => {
+    jest.clearAllMocks();
+    delete window.location; // Clear any existing mock
+    window.location = { href: "" }; // Mock window.location
+    useSearchParams.mockReturnValue([
+      new URLSearchParams(),
+      mockSetSearchParams,
+    ]); // Mock useSearchParams
+  });
+
+  test("renders loading state initially", async () => {
+    renderWithRouterAndContext(<DetailCircuitMap />);
+    await waitFor(() => {
+      expect(screen.getByTestId("loader")).toBeInTheDocument();
+    });
+  });
+
+  test("renders map component", async () => {
+    renderWithRouterAndContext(<DetailCircuitMap />);
+    await waitFor(() =>
+      expect(screen.getByTestId("detail-circuit-map")).toBeInTheDocument()
+    );
+  });
+
+  test("displays the correct title", async () => {
+    renderWithRouterAndContext(<DetailCircuitMap />);
+    await waitFor(() =>
+      expect(screen.getByText(/Jurisdiction of/i)).toBeInTheDocument()
+    );
+  });
+
+  test("navigates to main page when 'Return to Main' button is clicked", async () => {
+    renderWithRouterAndContext(<DetailCircuitMap />);
+
+    const returnButton = screen.getByRole("button", {
+      name: /Return to Main/i,
+    });
+    fireEvent.click(returnButton);
+
+    await waitFor(() => {
+      expect(window.location.href).toBe("/SLCM/home");
+    });
+  });
+
+  // test("calls applyFilter when 'Apply Filter' button is clicked", async () => {
+  //   // Mock the initial state of grids
+  //   const grids = [
+  //     { gridId: 0, gridName: "None" },
+  //     { gridId: 1, gridName: "Grid A" },
+  //     { gridId: 2, gridName: "Grid B" },
+  //   ];
+
+  //   // Mock the component's state
+  //   jest.spyOn(React, "useState").mockImplementationOnce(() => [2, jest.fn()]); // Mock index as 2
+  //   jest
+  //     .spyOn(React, "useState")
+  //     .mockImplementationOnce(() => [grids, jest.fn()]); // Mock grids
+
+  //   renderWithRouterAndContext(<DetailCircuitMap />);
+
+  //   // Mock the dropdown selection
+  //   const select = screen.getByRole("combobox");
+  //   fireEvent.change(select, { target: { value: "2" } });
+
+  //   // Click the "Apply Filter" button
+  //   const applyFilterButton = screen.getByRole("button", {
+  //     name: /Apply Filter/i,
+  //   });
+  //   fireEvent.click(applyFilterButton);
+
+  //   // Wait for any asynchronous operations to complete
+  //   await waitFor(() => {
+  //     //   expect(mockSetSearchParams).toHaveBeenCalled();
+  //   });
+  // });
+});
